@@ -34,7 +34,7 @@ showTableOfContents: true
 showComments: true
 ---
 
-![](https://img.xdstudio.top/2026/10/f093c18080e6c36deb20fac1f51338e7.jpg)
+![](https://img.xdstudiolab.com/2026/10/f093c18080e6c36deb20fac1f51338e7.jpg)
 
 
 
@@ -46,7 +46,7 @@ showComments: true
 
 总量涨得越快，很多地方反而越觉得难。问题出在哪？一句话：流量增长，不等于价值留存。这篇文章想讲清楚一件事——在游客用脚投票、用算法选择目的地的今天，一个地方到底靠什么赢。
 
-![](https://img.xdstudio.top/2026/10/ce809cc3770f194e70d49b4d97bf89d3.webp)
+![](https://img.xdstudiolab.com/2026/10/ce809cc3770f194e70d49b4d97bf89d3.webp)
 
 ## 01 传统规划，为什么失灵了
 
@@ -72,7 +72,7 @@ showComments: true
 
 真正影响选择的，往往不是信息多少，而是判断成本。
 
-![](https://img.xdstudio.top/2026/10/54f925e0ca43ac85d4e4f32a90897ee5.webp)
+![](https://img.xdstudiolab.com/2026/10/54f925e0ca43ac85d4e4f32a90897ee5.webp)
 
 
 
@@ -104,7 +104,7 @@ AI没有凭空造出一个目的地。它只是以极低的边际成本，把隐
 
 这也意味着另一面：靠信息差"割韭菜"的时代结束了。当信息高度平权，过去能靠宣传掩盖的问题将无所遁形，真正经得起考验的，是产品、服务和真实的地方价值。
 
-![](https://img.xdstudio.top/2026/10/73a7e93133e35a974c4205cd067c2b7f.webp)
+![](https://img.xdstudiolab.com/2026/10/73a7e93133e35a974c4205cd067c2b7f.webp)
 
 ## 05 三个转变，一套判断框架
 

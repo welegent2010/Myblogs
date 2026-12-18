@@ -30,7 +30,7 @@ series:
 showTableOfContents: true
 showComments: true
 ---
-![](https://img.xdstudio.top/2026/10/579a8e7fdc02496a60c7456fb7a7fce2.jpg)
+![](https://img.xdstudiolab.com/2026/10/579a8e7fdc02496a60c7456fb7a7fce2.jpg)
 
 ## 执行摘要
 
